@@ -32,6 +32,9 @@ Skills (format Agent Skills `SKILL.md`) di folder [`skills/`](skills):
 - [`market-news`](skills/market-news/SKILL.md) — berita Bloomberg & media lain (termasuk Indonesia dan kesehatan), kurs USD/IDR, indikator makro & belanja kesehatan World Bank — semua tanpa kunci; harga saham & sentimen dengan kunci gratis Alpha Vantage
 - [`edit-videoremotion`](skills/edit-videoremotion/SKILL.md) — video pengajaran medis & materi: bukti → naskah → aset berlisensi → voiceover → caption → FFmpeg/Remotion → QA klinis → evaluasi
 
+Konsep tiap skill, alur antar-skill, dan rencana portfolio Market Research & Data Analyst:
+[`docs/PORTFOLIO.md`](docs/PORTFOLIO.md).
+
 ## MCP Training & Learning Development
 
 Paket untuk membuat pelatihan kesehatan berbasis bukti dari hulu ke hilir:
